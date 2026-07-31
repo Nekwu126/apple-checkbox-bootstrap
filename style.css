@@ -1,0 +1,220 @@
+/* ============================================
+   Apple Shop Checkout — Bootstrap Build
+   These rules sit ON TOP of Bootstrap. Layout
+   (columns, spacing, flex utilities) comes from
+   Bootstrap classes in the HTML. This file only
+   handles brand touches Bootstrap doesn't cover:
+   the hero banner, thumbnails, colors and fonts.
+   ============================================ */
+
+:root {
+  --bs-body-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --apple-accent: #0071e3;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1d1d1f;
+  background: #f5f5f7;
+}
+
+
+.hero {
+  position: relative;
+  min-height: 260px;
+  background: url(assets/background-image.png);
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 45%;
+  opacity: 0.5;
+}
+
+.hero::before {
+  width: 700px;
+  height: 700px;
+  background: rgba(255, 255, 255, 0.05);
+  top: -420px;
+  left: -120px;
+  transform: rotate(20deg);
+}
+
+.hero::after {
+  width: 900px;
+  height: 900px;
+  background: rgba(255, 255, 255, 0.04);
+  bottom: -760px;
+  right: -240px;
+  transform: rotate(-15deg);
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  padding-top: 48px;
+}
+
+.hero__title {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-left: 500px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background: #000000;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+
+.card {
+  position: relative;
+  z-index: 2;
+  margin-top: -140px;
+  margin-bottom: 80px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.card__right {
+  border-left: 1px solid #e8e8ed;
+}
+
+
+.product__thumb {
+  width: 90px;
+  height: 90px;
+  border-radius: 14px;
+  background-color: #f0f0f3;
+}
+
+.product__thumb--phone img{
+    margin-left: 25px;
+    margin-top: 5px;
+  
+}
+
+.product__thumb--watch img{
+    margin-left: 30px;
+    margin-top: 18px;
+ 
+}
+
+.product__thumb--imac img{
+    margin-left: 5px;
+    margin-top: 9px;
+}
+
+
+.remove-btn {
+  border: none;
+  background: none;
+  color: #a1a1a6;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.remove-btn:hover {
+  color: #1d1d1f;
+}
+
+
+.coupon-input {
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.apply-btn {
+  border-radius: 10px;
+  background: #1d1d1f;
+  color: #fff;
+  font-weight: 600;
+  padding: 0 22px;
+}
+
+.apply-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+
+.continue-btn {
+  border-radius: 10px;
+  background: #1d1d1f;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px;
+}
+
+.continue-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+.continue-btn:focus {
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.25);
+}
+
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  background: #fafafa;
+  border-color: #e8e8ed;
+  padding: 13px 14px;
+  font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--apple-accent);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.12);
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+
+@media (max-width: 991.98px) {
+  .card__right {
+    border-left: none;
+    border-top: 1px solid #e8e8ed;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero {
+    min-height: 180px;
+  }
+  .hero__inner {
+    padding-top: 32px;
+  }
+  .hero__title {
+    font-size: 22px;
+  }
+  .card {
+    margin-top: -60px;
+    margin-left: 16px;
+    margin-right: 16px;
+    width: auto;
+    border-radius: 16px;
+  }
+}

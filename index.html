@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Checkout</title>
+
+<!-- Bootstrap 5 CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <div class="hero">
+    <div class="container hero__inner" style="max-width: 1180px;">
+      <h1 class="hero__title d-flex align-items-center gap-3">
+        Checkout <span class="badge">3 ITEMS</span>
+      </h1>
+    </div>
+  </div>
+
+ 
+  <main class="container card" style="max-width: 1180px;">
+    <div class="row g-0">
+
+      
+      <section class="col-lg-7 card__left p-4 p-md-5" aria-label="Order items">
+
+        <ul class="list-unstyled product-list mb-0">
+
+          <li class="product d-flex gap-3 py-4 border-bottom pt-0">
+            <div class="product__thumb product__thumb--phone flex-shrink-0"><img src="assets/Gold.png" alt=""></div>
+            <div class="product__body flex-grow-1 d-flex flex-column justify-content-between">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <p class="mb-0 fw-semibold">iPhone 12 Pro</p>
+                <p class="mb-0 fw-semibold">$999.00</p>
+              </div>
+              <p class="mb-0 text-secondary small mt-1">Golden</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-secondary small">x 1</p>
+                <button type="button" class="remove-btn" aria-label="Remove iPhone 12 Pro">&times;</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product d-flex gap-3 py-4 border-bottom">
+            <div class="product__thumb product__thumb--watch flex-shrink-0"><img src="assets/Apple-watch.png" alt=""></div>
+            <div class="product__body flex-grow-1 d-flex flex-column justify-content-between">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <p class="mb-0 fw-semibold">Apple Watch</p>
+                <p class="mb-0 fw-semibold">$399.00</p>
+              </div>
+              <p class="mb-0 text-secondary small mt-1">Blue</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-secondary small">x 1</p>
+                <button type="button" class="remove-btn" aria-label="Remove Apple Watch">&times;</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product d-flex gap-3 py-4 border-bottom">
+            <div class="product__thumb product__thumb--imac flex-shrink-0"><img src="assets/iMac.png" alt=""></div>
+            <div class="product__body flex-grow-1 d-flex flex-column justify-content-between">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <p class="mb-0 fw-semibold">iMac</p>
+                <p class="mb-0 fw-semibold">$1199.00</p>
+              </div>
+              <p class="mb-0 text-secondary small mt-1">Green</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <p class="mb-0 text-secondary small">x 1</p>
+                <button type="button" class="remove-btn" aria-label="Remove iMac">&times;</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="d-flex gap-3 mt-4">
+          <input type="text" class="form-control coupon-input" placeholder="Enter coupon code" aria-label="Coupon code">
+          <button type="button" class="btn apply-btn text-nowrap">Apply Coupon</button>
+        </div>
+
+        <dl class="totals mt-4 pt-4 border-top mb-0">
+          <div class="d-flex justify-content-between small text-secondary mb-2">
+            <dt class="fw-normal">Sub total</dt><dd class="mb-0">$2597.00</dd>
+          </div>
+          <div class="d-flex justify-content-between small text-secondary mb-2">
+            <dt class="fw-normal">Tax</dt><dd class="mb-0">$623.28</dd>
+          </div>
+          <div class="d-flex justify-content-between fw-bold">
+            <dt>Total</dt><dd class="mb-0">$3220.28</dd>
+          </div>
+        </dl>
+      </section>
+
+      
+      <section class="col-lg-5 card__right p-4 p-md-5" aria-label="Contact information">
+        <h2 class="h6 fw-bold mb-4">Contact Information</h2>
+
+        <form novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">First &amp; Last name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter first &amp; last name" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter email address" required>
+          </div>
+
+          <div class="row g-3 mb-4">
+            <div class="col-6">
+              <label for="country" class="form-label">Country</label>
+              <select class="form-select" id="country" required>
+                <option value="finland" selected>Finland</option>
+                <option value="us">United States</option>
+                <option value="ng">Nigeria</option>
+                <option value="uk">United Kingdom</option>
+                <option value="ca">Canada</option>
+                <option value="de">Germany</option>
+              </select>
+            </div>
+            <div class="col-6">
+              <label for="postal" class="form-label">Postal Code</label>
+              <input type="text" class="form-control" id="postal" placeholder="00270" inputmode="numeric" required>
+            </div>
+          </div>
+
+          <button type="submit" class="btn continue-btn w-100">Continue</button>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
